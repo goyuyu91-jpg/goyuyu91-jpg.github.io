@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300">
+<rect width="500" height="300" fill="#edf4ff"/>
+<g fill="none" stroke="#5884df" stroke-width="3"><path d="M100 60h50v180h-50m50-90H95m55 0h55m100 0h45V60h50m-50 90h50m-50 0v90h50"/></g>
+<g fill="#1649b0" font-family="Arial,sans-serif" font-size="24" font-weight="bold" text-anchor="middle">
+<rect x="190" y="98" width="120" height="104" rx="14" fill="#1743a4"/>
+<text x="250" y="158" fill="white">main</text>
+<text x="65" y="68">Key</text><text x="65" y="158">IIC</text><text x="69" y="248">Ul</text>
+<text x="435" y="68">LED</text><text x="435" y="158">Seg</text><text x="444" y="248" font-size="21">1-Wire</text></g></svg>
